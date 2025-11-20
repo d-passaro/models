@@ -1,0 +1,6 @@
+mctx>=0.0.5
+jax>=0.4.0
+jaxlib>=0.4.0
+chex>=0.1.0
+numpy>=1.20.0
+dm-tree>=0.1.8
